@@ -1,0 +1,2 @@
+import qpsolvers
+print(qpsolvers.available_solvers)
